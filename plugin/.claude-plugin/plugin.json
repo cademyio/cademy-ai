@@ -1,7 +1,7 @@
 {
     "name": "cademy",
     "displayName": "Cademy",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Cademy is the AI-native training management system (TMS) with course booking, LMS and training CRM in one platform. Manage courses, dates, bookings, learners, certificates and invoices, with skills for running a course day, chasing unpaid bookings, setting up a course, a bookings report and spreadsheet imports.",
     "author": {
         "name": "Cademy",

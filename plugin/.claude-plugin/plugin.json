@@ -1,7 +1,7 @@
 {
     "name": "cademy",
     "displayName": "Cademy",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Cademy is the AI-native training management system (TMS) with course booking, LMS and training CRM in one platform. Manage courses, dates, bookings, learners, certificates and invoices, with skills for running a course day, chasing unpaid bookings, setting up a course, a bookings report and spreadsheet imports.",
     "author": {
         "name": "Cademy",
@@ -20,7 +20,6 @@
         "bookings",
         "certificates"
     ],
-    "icon": "./assets/logo-512.png",
     "documentationUrl": "https://help.cademy.io/en/articles/18547504-set-up-cademy-mcp-in-chatgpt-claude-codex-and-other-ai-apps",
     "supportUrl": "https://help.cademy.io",
     "privacyPolicyUrl": "https://cademy.io/privacy",

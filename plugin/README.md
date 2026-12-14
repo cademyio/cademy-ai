@@ -29,6 +29,16 @@ Cademy is the AI-native training management system for training providers: cours
 
 Set-up guide: <https://help.cademy.io/en/articles/18547504-set-up-cademy-mcp-in-chatgpt-claude-codex-and-other-ai-apps>
 
+## What the Cademy server can do
+
+The plugin connects to Cademy's AI app server, `https://mcp.cademy.io/mcp`. Besides reading your Cademy data, its tools can make these changes. Each one runs only for a signed-in Cademy user whose role allows it, and the AI shows a preview and asks you before any of them.
+
+- **Send emails and messages:** send bulk emails to learners and contacts (`send_bulk_email`), reply to and start inbox conversations (`reply_to_conversation`, `start_conversation`), forward and resend emails (`forward_email`, `resend_email`), resend certificates and credit notes (`resend_certificate`, `resend_credit_note`), request feedback (`request_feedback`), and send the booking, order and certificate emails Cademy normally sends when bookings, orders and certificates are created or changed.
+- **Publish:** make courses public or hidden (`set_course_visibility`), change which courses a collection shows (`change_collection_courses`), publish and reply to reviews (`publish_review`, `reply_to_review`).
+- **Delete and cancel:** delete or archive records (`delete_record`), cancel orders, registrations, subscriptions and pay links (`cancel_order`, `cancel_registration`, `cancel_subscription`, `cancel_pay_link`), reject orders and decline booking requests (`reject_order`, `decline_booking_request`), and revoke certificates and awards (`revoke_certificate`, `revoke_awards`).
+- **Take or record payments:** approve an order, which charges a card payment the customer authorised at checkout (`approve_order`), create pay links customers pay through (`create_pay_link`), issue invoices (`issue_invoice`), record payments and mark invoices paid (`record_order_payment`, `mark_invoice_paid`), and change gift card balances (`adjust_gift_card_balance`). The server never refunds: `prepare_refund` only gives a link where a Cademy System Admin confirms the refund in the Cademy app.
+- **Change access:** add or cancel learner subscriptions and memberships (`add_subscription`, `cancel_subscription`), change organisation contacts' roles and remove people from organisations (`set_organisation_roles`, `remove_from_organisation`).
+
 ## Safety
 
 - Every change goes through the same permission checks, plan limits and Activity Log as the Cademy app.
